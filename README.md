@@ -10,7 +10,7 @@
 🎓 **Software Development & Design Student** | 🇲🇦 Morocco  
 💡 Passionate about **computer science, programming, and technology**
 
-I am a first-year university student in **software development and design**, deeply interested in **IT, coding, and modern technologies**.  
+I am a second-year university student in **software development and design**, deeply interested in **IT, coding, and modern technologies**.  
 I enjoy **learning step by step, solving problems**, and building projects that help me grow as a future developer.
 
 My goal is to **develop my skills**, create useful projects, and build a **strong and professional GitHub profile** while staying true to my values.
